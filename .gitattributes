@@ -1,0 +1,4 @@
+* text=auto
+*.txt text eol=lf
+crlf.txt -text
+*.bin binary
